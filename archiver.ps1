@@ -1,0 +1,1 @@
+python archive_dataset.py "C:\Users\zengj\Downloads\dataset_2017_phd_collision_zhang\raw\Collisions"  --prefix "collision-" -o "C:\Users\zengj\Downloads\Collisions"
